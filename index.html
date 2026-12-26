@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#1f1b17">
   <title>جولة افتراضية – شقة نموذجية 120 م²</title>
-  <meta name="description" content="جولة ثلاثية الأبعاد تفاعلية في شقة نموذجية مساحتها 120 م² – نموذج توضيحي.">
+  <meta name="description" content="جولة 360° تفاعلية في شقة نموذجية مساحتها 120 م² – نموذج توضيحي.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -38,16 +38,16 @@
       <div class="lmark" aria-hidden="true">
         <svg viewBox="0 0 64 64" width="56" height="56"><path d="M8 30 32 10l24 20v24H8z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M26 54V38h12v16" fill="none" stroke="currentColor" stroke-width="3"/></svg>
       </div>
-      <div class="ltitle">جولة افتراضية ثلاثية الأبعاد</div>
+      <div class="ltitle">جولة افتراضية 360°</div>
       <div class="lsub">شقة نموذجية · 120 م² · غرفتا نوم</div>
       <div class="lprog"><div id="lbar"></div></div>
-      <div class="lrow"><span id="ltxt">تحميل المحرك ثلاثي الأبعاد…</span><span id="lpct">5%</span></div>
+      <div class="lrow"><span id="ltxt">جاري التحميل…</span><span id="lpct">5%</span></div>
       <div class="ldemo">نموذج توضيحي – ليس وحدة حقيقية</div>
     </div>
   </div>
 
-  <canvas id="scene" aria-label="عرض ثلاثي الأبعاد للشقة"></canvas>
-  <div id="labels"></div>
+  <canvas id="scene" aria-label="جولة 360 درجة في الشقة"></canvas>
+  <div id="doll" hidden dir="ltr"><div class="dollin"><img id="dollImg" src="panos/dollhouse.jpg" alt="منظر علوي للشقة"><div id="dollPts"></div></div></div>
 
   <header class="topbar">
     <div class="brandbox">
@@ -55,7 +55,7 @@
       <div class="demo">نموذج توضيحي – ليس وحدة حقيقية</div>
     </div>
     <div class="modes" role="tablist">
-      <button id="modeWalk" class="mbtn" role="tab"><svg viewBox="0 0 24 24" width="18" height="18"><circle cx="13" cy="4" r="2" fill="currentColor"/><path d="M10 22l2-7 3 3v6M8 12l2-4 4 1 3 4M12 15l-1-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>تجوّل</button>
+      <button id="modeWalk" class="mbtn" role="tab"><svg viewBox="0 0 24 24" width="18" height="18"><circle cx="13" cy="4" r="2" fill="currentColor"/><path d="M10 22l2-7 3 3v6M8 12l2-4 4 1 3 4M12 15l-1-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>جولة 360°</button>
       <button id="modeDoll" class="mbtn on" role="tab"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 8l9-5 9 5v8l-9 5-9-5z M3 8l9 5 9-5 M12 13v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>منظر علوي</button>
     </div>
   </header>
@@ -111,6 +111,6 @@
   <div id="toast" role="status"></div>
 
   <noscript><div style="padding:24px;font-family:sans-serif">يتطلب هذا العرض تفعيل JavaScript.</div></noscript>
-  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/tour.js"></script>
 </body>
 </html>

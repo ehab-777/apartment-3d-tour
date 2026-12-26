@@ -1,20 +1,26 @@
 # Credits & Licenses
 
-All third-party assets used in this demo are free and licensed **CC0 (public domain)**.
+The 360° images in `panos/` were rendered in **Blender (Cycles)** from a virtual model built for this demo.
+All third-party assets used are **CC0 (public domain)** from **Poly Haven** — https://polyhaven.com
 
-## Textures — Poly Haven (https://polyhaven.com) — CC0
-| File | Asset | Used for |
-|---|---|---|
-| `assets/textures/laminate_floor_02_*` | [Laminate Floor 02](https://polyhaven.com/a/laminate_floor_02) | Wood floors (bedrooms, living, corridor) |
-| `assets/textures/marble_01_*` | [Marble 01](https://polyhaven.com/a/marble_01) | Kitchen & bathroom floor tiles, countertops, stone feature walls |
-| `assets/textures/kitchen_wood_*` | [Kitchen Wood](https://polyhaven.com/a/kitchen_wood) | Cabinetry, furniture, doors, wall slats |
+## 3D models (Poly Haven, CC0)
+modern_arm_chair_01 · mid_century_lounge_chair · coffee_table_round_01 · modern_wooden_cabinet · drawer_cabinet ·
+side_table_01 · dining_chair_02 · potted_plant_01 · potted_plant_02 · potted_plant_04 · modern_ceiling_lamp_01 ·
+desk_lamp_arm_01 · ceramic_vase_01 · ceramic_vase_03 · hanging_picture_frame_02 · wooden_bowl_01 · food_apple_01 ·
+lemon · tea_set_01
 
-## Generated in code (no external asset)
-- All 3D models (walls, doors, windows, furniture, appliances, fixtures, skyline) are built from
-  clean parametric Three.js geometry in `js/apartment.js`.
-- Bathroom wall tiles, fabric, facade and wall-art textures are drawn procedurally on `<canvas>`.
-- Sky is a procedural gradient shader.
+## Textures (Poly Haven, CC0)
+wood_floor · white_plaster_02 · rough_linen · velour_velvet · oak_veneer_01 · white_oak_veneer · black_oak_veneer ·
+marble_01 · terrazzo_tiles · dirty_carpet · aerial_sand
+
+## HDRI sky (Poly Haven, CC0)
+kloofendal_43d_clear_puresky
+
+## Made for this project
+Walls, windows, doors, sofa, beds, wardrobes, kitchen, bathrooms and the surrounding city were modelled
+procedurally (`_source/scene.py`, not deployed). The building facade texture was generated in code.
 
 ## Libraries & fonts
-- [three.js](https://threejs.org) r170 — MIT License (loaded from jsDelivr CDN)
-- [IBM Plex Sans Arabic](https://fonts.google.com/specimen/IBM+Plex+Sans+Arabic) — SIL Open Font License 1.1 (Google Fonts)
+- three.js r170 — MIT License (jsDelivr CDN)
+- IBM Plex Sans Arabic — SIL Open Font License 1.1 (Google Fonts)
+- Blender — GPL (used offline for rendering only)
